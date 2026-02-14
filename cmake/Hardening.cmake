@@ -1,7 +1,7 @@
 include(CheckCXXCompilerFlag)
 
 macro(
-  myproject_enable_hardening
+  cmake_template_for_c__project_enable_hardening
   target
   global
   ubsan_minimal_runtime)

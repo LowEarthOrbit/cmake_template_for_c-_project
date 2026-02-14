@@ -1,5 +1,5 @@
 function(
-  myproject_enable_sanitizers
+  cmake_template_for_c__project_enable_sanitizers
   project_name
   ENABLE_SANITIZER_ADDRESS
   ENABLE_SANITIZER_LEAK

@@ -1,4 +1,4 @@
-#include <myproject/sample_library.hpp>
+#include <cmake_template_for_c__project/sample_library.hpp>
 
 int factorial(int input) noexcept
 {
